@@ -99,9 +99,37 @@ a:hover {
   margin-bottom: 0.5rem;
 }
 
-.app-list li a {
+.app-list li .project-name {
   font-weight: 500;
   font-size: 1.05rem;
+}
+
+.project-desc {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0.15rem 0 0;
+}
+
+.lead {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+.doc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: #eef0f3;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
 }
 
 footer {
@@ -149,5 +177,9 @@ footer {
 
   footer {
     border-top: 1px solid #000;
+  }
+
+  code {
+    background: none;
   }
 }

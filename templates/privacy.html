@@ -1,31 +1,28 @@
 <!doctype html>
 <!--
   PRIVACY POLICY TEMPLATE
-  ========================
-  To create a new app's privacy policy:
-  1. Copy this file to policies/<app-slug>.html
-  2. Replace all placeholders (search for [ ]):
-     - [APP_NAME]                 → Your app's display name
-     - [BUSINESS_NAME]            → Your legal business/entity name
-     - [BUSINESS_EMAIL]           → Contact email address
-     - [BUSINESS_ADDRESS]         → Business address (city, state, etc.)
-     - [WEBSITE_URL]              → Your app or business website URL
-     - [DATA_COLLECTION_METHODS]  → How you collect data (e.g., "via our mobile application, by email")
-     - [LAST_UPDATED]             → Date of last update (e.g., "11 April 2026")
-  3. Add an entry to index.html linking to the new policy
-  4. Commit and push — GitHub Pages auto-deploys
+  =======================
+  Copy to <app-slug>/privacy.html and replace every [PLACEHOLDER].
+  See README.md for the full list of placeholders.
+
+  This template is a floor, not a ceiling. It states general obligations under
+  the Australian Privacy Principles; it does not describe what YOUR app does.
+  Before publishing, read the app's database schema and its dependency list and
+  document what it actually collects, who it is actually shared with, and how
+  long it is actually kept. okitrack/privacy.html is the worked example.
 -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
     <title>Privacy Policy - [APP_NAME]</title>
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
     <div class="container">
       <header>
-        <nav><a href="../index.html">&larr; All Policies</a></nav>
+        <nav><a href="index.html">&larr; [APP_NAME]</a></nav>
         <h1>[APP_NAME] Privacy Policy</h1>
         <p class="last-updated">Last updated: [LAST_UPDATED]</p>
       </header>
