@@ -1,6 +1,6 @@
 ---
 name: add-project
-description: Add a new project to the GitHub Pages site — landing page, privacy policy and terms of service. Use when publishing legal pages or a landing page for a new app.
+description: Add a new project to the site — landing page, privacy policy and terms of service. Use when publishing legal pages or a landing page for a new app.
 argument-hint: "[app-name]"
 disable-model-invocation: true
 ---
@@ -110,8 +110,10 @@ Stage only the new project folder and `index.html`.
 
 ## 8. Confirm the deployment
 
+Check that each new page returns `200`:
+
 ```bash
-gh api repos/SeanErvinson/apps/pages --jq '.status'
+curl -s -o /dev/null -w '%{http_code}\n' https://seanervinson.com/apps/<app-slug>/privacy.html
 ```
 
-Report the live URLs under `https://seanervinson.github.io/apps/<app-slug>/`.
+Report the live URLs under `https://seanervinson.com/apps/<app-slug>/`.

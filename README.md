@@ -2,8 +2,8 @@
 
 Landing pages, privacy policies and terms of service for my applications.
 
-A plain static site — no build step, no dependencies. Push to `main` and GitHub
-Pages publishes it at <https://seanervinson.github.io/apps/>.
+A plain static site — no build step, no dependencies. It is served at
+<https://seanervinson.com/apps/>.
 
 ## Structure
 
@@ -13,7 +13,6 @@ One folder per project, named after the app slug (lowercase, hyphenated):
 /
 ├── index.html          directory of all projects
 ├── style.css           the only stylesheet, shared by every page
-├── .nojekyll           stops Pages running Jekyll over the repo
 ├── templates/          placeholder copies to start a new project from
 │   ├── landing.html
 │   ├── privacy.html
